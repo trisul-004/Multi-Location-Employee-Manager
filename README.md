@@ -1,50 +1,99 @@
-# Welcome to your Expo app 👋
+# 📱 Multi-Location Employee Manager
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A **React Native (Expo)** mobile application for managing employees and cashflow across multiple business locations.  
+The app allows businesses to securely log in, add and manage employees with their details, and maintain **separate lists per location**.  
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- 🔐 **User Authentication**  
+  Secure login and signup using **Firebase Authentication** with session persistence.  
 
-2. Start the app
+- 🏢 **Multi-Location Management**  
+  Employees are grouped by location, ensuring clear data separation.  
 
-   ```bash
-    npx expo start
-   ```
+- 👨‍💼 **Employee Management**  
+  - Add employees with **Name, Job Title, and Salary**  
+  - Delete employees when required  
+  - View employee details in clean scrollable lists  
 
-In the output, you'll find options to open the app in a
+- 💾 **Persistent Storage**  
+  Employee data is stored locally using **AsyncStorage** for offline access.  
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- 🎨 **Beautiful UI/UX**  
+  - Floating **“+” action button** for adding employees  
+  - Centered modal popups with cancel (❌) and add options  
+  - Gradient styling and responsive layouts  
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🛠️ Tech Stack
 
-When you're ready, run:
+- **React Native (Expo)**
+- **Firebase Authentication**
+- **AsyncStorage**
+- **Expo Router**
+- **React Context API**
 
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
 ```bash
-npm run reset-project
+git clone https://github.com/your-username/employee-manager.git
+cd employee-manager
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Install dependencies
+```bash
+npm install
+```
 
-## Learn more
+### 3. Add Firebase Config  
+Create a Firebase project and add your configuration inside a `firebaseConfig.js` file.
 
-To learn more about developing your project with Expo, look at the following resources:
+```js
+// firebaseConfig.js
+import { initializeApp } from "firebase/app";
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT_ID.appspot.com",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "YOUR_APP_ID",
+};
 
-## Join the community
+export const app = initializeApp(firebaseConfig);
+```
 
-Join our community of developers creating universal apps.
+### 4. Run the app
+```bash
+npx expo start
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Scan the QR code in your Expo Go app to launch 🚀  
+
+---
+
+## 📸 Screenshots
+(Add screenshots of Login, Employee List, and Add Employee Modal here)
+
+---
+
+## 📌 Future Improvements
+- Cloud Firestore integration for real-time sync across devices  
+- Role-based access control (Admin vs Employee)  
+- Export employee data (CSV/PDF)  
+
+---
+
+## 👤 Author
+**Your Name**  
+- GitHub: [@your-username](https://github.com/your-username)  
+- LinkedIn: [Your LinkedIn Profile]  
